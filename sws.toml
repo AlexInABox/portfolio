@@ -1,13 +1,16 @@
 [general]
 root = "/public"
 include-hidden = true
-cors-allow-origins = "*"
 redirect-trailing-slash = false
 
 [advanced]
 [[advanced.headers]]
 source = "/.well-known/openpgpkey/hu/*"
-headers = { Content-Type = "application/octet-stream" }
+headers = { Content-Type = "application/octet-stream", Access-Control-Allow-Origin = "*" }
+
+[[advanced.headers]]
+source = "/.well-known/openpgpkey/policy"
+headers = { Content-Type = "text/plain", Access-Control-Allow-Origin = "*" }
 
 [[advanced.headers]]
 source = "/.well-known/pgp/*"
