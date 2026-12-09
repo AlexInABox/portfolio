@@ -4,13 +4,10 @@ include-hidden = true
 redirect-trailing-slash = false
 
 [advanced]
-[[advanced.headers]]
-source = "/.well-known/openpgpkey/hu/*"
-headers = { Content-Type = "application/octet-stream", Access-Control-Allow-Origin = "*" }
 
 [[advanced.headers]]
-source = "/.well-known/openpgpkey/policy"
-headers = { Content-Type = "text/plain", Access-Control-Allow-Origin = "*" }
+source = "/.well-known/openpgpkey/**"
+headers = { Access-Control-Allow-Origin = "*" }
 
 [[advanced.headers]]
 source = "/.well-known/pgp/*"
