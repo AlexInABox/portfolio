@@ -2,6 +2,7 @@
 root = "/public"
 include-hidden = true
 cors-allow-origins = "*"
+redirect-trailing-slash = false
 
 [advanced]
 [[advanced.headers]]

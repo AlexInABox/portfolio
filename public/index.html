@@ -1,6 +1,13 @@
 <!doctype html>
 <html lang="en">
   <head>
+    <script>
+      // When people accidentally open the site with a trailing slash in the url we want to auto rewrite that here. Should be safe lol. (hope)
+      if (window.location.pathname.length > 1 && window.location.pathname.endsWith('/')) {
+        window.history.replaceState('', '', window.location.pathname.slice(0, -1));
+      }
+    </script>
+
     <link rel="stylesheet" href="index.css" />
 
     <link
